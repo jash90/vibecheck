@@ -453,6 +453,16 @@ Only use `style={{...}}` when `className` can't express it:
 
 ---
 
+## 15. Accessibility
+
+- **Labels on all form fields.** `<label htmlFor>` or `aria-label`.
+- **Keyboard navigation:** focus trap in modals, Escape closes.
+- **Color contrast:** WCAG AA minimum (4.5:1 for text).
+- **Screen readers:** semantic HTML (`<nav>`, `<main>`, `<article>`).
+  React Native: `accessibilityLabel`, `accessibilityRole`.
+
+---
+
 ## 17. When This Doc is Wrong
 
 If you find a convention that contradicts the actual codebase, do **one** of:
@@ -473,7 +483,7 @@ When working on Convex code, **always read `convex/_generated/ai/guidelines.md` 
 Convex agent skills for common tasks can be installed by running `npx convex ai-files install`.
 <!-- convex-ai-end -->
 
-## Rules kept from trimmed sections
+## Additional rules
 
 - Components accepting `onPress`, `onChange`, etc. MUST call them consistently — don't silently swallow events.
 - **Update DTOs are standalone** `z.object({...}).strict()` — NEVER `.partial()` of create schema (accidentally strips required fields).
